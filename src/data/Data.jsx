@@ -94,11 +94,6 @@ export const database = [
         id: 3,
         name: "PostgreSQL",
         stage: "Experienced"
-    },
-    {
-        id: 4,
-        name: "ASP.NET Core MVC",
-        stage: "Beginner"
     }
 ]
 
