@@ -50,7 +50,7 @@ export const backend = [
     {
         id: 3,
         name: "Spring Boot",
-        stage: "Beginner"
+        stage: "Experienced"
     },
     {
         id: 4,
@@ -62,11 +62,11 @@ export const backend = [
         name: "MongoDB",
         stage: "Experienced"
     },
-    {
-        id: 6,
-        name: "Firebase",
-        stage: "Beginner"
-    },
+    // {
+    //     id: 6,
+    //     name: "Firebase",
+    //     stage: "Beginner"
+    // },
     {
         id: 7,
         name: "Microsoft SQL Server",
@@ -116,7 +116,7 @@ export const programmingLanguage = [
     {
         id: 4,
         name: "Java",
-        stage: "Intermediate"
+        stage: "Experienced"
     },
     {
         id: 5,
