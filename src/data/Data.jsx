@@ -128,11 +128,11 @@ export const programmingLanguage = [
     //     name: "PHP",
     //     stage: "Beginner"
     // },
-    {
-        id: 7,
-        name: "COBOL",
-        stage: "Intermediate"
-    }
+    // {
+    //     id: 7,
+    //     name: "COBOL",
+    //     stage: "Intermediate"
+    // }
 ]
 
 export const softwareTesting = [
