@@ -123,11 +123,11 @@ export const programmingLanguage = [
         name: "C#",
         stage: "Intermediate"
     },
-    {
-        id: 6,
-        name: "PHP",
-        stage: "Beginner"
-    },
+    // {
+    //     id: 6,
+    //     name: "PHP",
+    //     stage: "Beginner"
+    // },
     {
         id: 7,
         name: "COBOL",
