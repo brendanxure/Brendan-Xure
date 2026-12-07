@@ -173,12 +173,12 @@ export const services = [
         id: 5,
         title: "Web Automated Testing",
         image: "https://github.com/developedbyed/react-portofolio-with-tailwind/blob/main/public/design.png?raw=true"
-    },
-    {
-        id: 6,
-        title: "Mainframe Development",
-        image: "https://github.com/developedbyed/react-portofolio-with-tailwind/blob/main/public/design.png?raw=true"
-    }
+    // },
+    // {
+    //     id: 6,
+    //     title: "Mainframe Development",
+    //     image: "https://github.com/developedbyed/react-portofolio-with-tailwind/blob/main/public/design.png?raw=true"
+    // }
 ]
 
 export const Portfolios = [
