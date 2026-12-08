@@ -218,12 +218,12 @@ export const Portfolios = [
         picture: "https://images.pexels.com/photos/5211446/pexels-photo-5211446.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
         link: "https://schoolweb-re12.onrender.com/"
     },
-    {
-        id: 7,
-        body: "Food Delivery",
-        picture: "https://images.pexels.com/photos/15141034/pexels-photo-15141034.jpeg?auto=compress&cs=tinysrgb&w=600",
-        link: "https://xurefood.onrender.com/"
-    },
+    // {
+    //     id: 7,
+    //     body: "Food Delivery",
+    //     picture: "https://images.pexels.com/photos/15141034/pexels-photo-15141034.jpeg?auto=compress&cs=tinysrgb&w=600",
+    //     link: "https://xurefood.onrender.com/"
+    // },
     // {
     //     id: 8,
     //     body: "Travelling Agency",
