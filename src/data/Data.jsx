@@ -173,7 +173,7 @@ export const services = [
         id: 5,
         title: "Web Automated Testing",
         image: "https://github.com/developedbyed/react-portofolio-with-tailwind/blob/main/public/design.png?raw=true"
-    // },
+    }
     // {
     //     id: 6,
     //     title: "Mainframe Development",
@@ -224,18 +224,18 @@ export const Portfolios = [
         picture: "https://images.pexels.com/photos/15141034/pexels-photo-15141034.jpeg?auto=compress&cs=tinysrgb&w=600",
         link: "https://xurefood.onrender.com/"
     },
-    {
-        id: 8,
-        body: "Travelling Agency",
-        picture: "https://images.pexels.com/photos/2507007/pexels-photo-2507007.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-        link: "https://xurevacation.onrender.com/"
-    },
-    {
-        id: 9,
-        body: "Crypto Currency Dashbord",
-        picture: "https://images.pexels.com/photos/186464/pexels-photo-186464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-        link: "https://cypto-dashboard.onrender.com/"
-    },
+    // {
+    //     id: 8,
+    //     body: "Travelling Agency",
+    //     picture: "https://images.pexels.com/photos/2507007/pexels-photo-2507007.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    //     link: "https://xurevacation.onrender.com/"
+    // },
+    // {
+    //     id: 9,
+    //     body: "Crypto Currency Dashbord",
+    //     picture: "https://images.pexels.com/photos/186464/pexels-photo-186464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    //     link: "https://cypto-dashboard.onrender.com/"
+    // },
     {
         id: 10,
         body: "XureFlix",
