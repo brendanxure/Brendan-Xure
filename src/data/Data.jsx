@@ -236,10 +236,10 @@ export const Portfolios = [
     //     picture: "https://images.pexels.com/photos/186464/pexels-photo-186464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
     //     link: "https://cypto-dashboard.onrender.com/"
     // },
-    {
-        id: 10,
-        body: "XureFlix",
-        picture: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-        link: "https://xureflix.onrender.com/"
-    }
+    // {
+    //     id: 10,
+    //     body: "XureFlix",
+    //     picture: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    //     link: "https://xureflix.onrender.com/"
+    // }
 ]
