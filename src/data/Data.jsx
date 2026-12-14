@@ -216,7 +216,7 @@ export const Portfolios = [
         id: 6,
         body: "XureClaims",
         picture: "https://images.pexels.com/photos/5211446/pexels-photo-5211446.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-        link: ""
+        link: "https://xure-claims-client.vercel.app/"
     },
     // {
     //     id: 7,
