@@ -200,12 +200,12 @@ export const Portfolios = [
         picture: VolunteerConnectImage,
         link: "https://volunteerconnect-8z7a.onrender.com/#/"
     },
-    {
-        id: 4,
-        body: "DC Grade Portal",
-        picture: DCGradePortalImage,
-        link: "https://dcgradeportal.onrender.com"
-    },
+    // {
+    //     id: 4,
+    //     body: "DC Grade Portal",
+    //     picture: DCGradePortalImage,
+    //     link: "https://dcgradeportal.onrender.com"
+    // },
     {
         id: 5,
         body: "Xurepify",
