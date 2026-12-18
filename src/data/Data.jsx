@@ -2,6 +2,7 @@ import FliprechargeImage from "../components/Fliprecharge.png"
 import DRTTrackerImage from "../components/drttracker.png"
 import VolunteerConnectImage from "../components/volunteerconnect.png"
 import DCGradePortalImage from "../components/dcgradeportal.png"
+import Xureclaims from "../components/Xureclaims.png"
 
 export const frontend = [
     {
