@@ -52,11 +52,11 @@ export const backend = [
         name: "Spring Boot",
         stage: "Experienced"
     },
-    {
-        id: 4,
-        name: "ASP.NET Core MVC",
-        stage: "Beginner"
-    },
+    // {
+    //     id: 4,
+    //     name: "ASP.NET Core MVC",
+    //     stage: "Beginner"
+    // },
     {
         id: 5,
         name: "MongoDB",
