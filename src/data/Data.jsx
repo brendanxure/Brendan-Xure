@@ -146,6 +146,11 @@ export const softwareTesting = [
         name: "Selenium Webdriver",
         stage: "Intermediate"
     },
+    {
+        id: 3,
+        name: "",
+        stage: "Intermediate"
+    },
 ]
 
 export const services = [
