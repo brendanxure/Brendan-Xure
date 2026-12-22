@@ -148,7 +148,7 @@ export const softwareTesting = [
     },
     {
         id: 3,
-        name: "",
+        name: "Postman",
         stage: "Intermediate"
     },
 ]
