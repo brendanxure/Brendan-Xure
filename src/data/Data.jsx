@@ -118,11 +118,11 @@ export const programmingLanguage = [
         name: "Java",
         stage: "Experienced"
     },
-    {
-        id: 5,
-        name: "C#",
-        stage: "Intermediate"
-    },
+    // {
+    //     id: 5,
+    //     name: "C#",
+    //     stage: "Intermediate"
+    // },
     // {
     //     id: 6,
     //     name: "PHP",
