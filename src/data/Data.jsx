@@ -149,7 +149,7 @@ export const softwareTesting = [
     {
         id: 3,
         name: "Postman",
-        stage: "Intermediate"
+        stage: "Experi"
     },
 ]
 
