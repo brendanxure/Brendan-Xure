@@ -149,7 +149,7 @@ export const softwareTesting = [
     {
         id: 3,
         name: "Postman",
-        stage: "Experi"
+        stage: "Experienced"
     },
 ]
 
@@ -212,7 +212,7 @@ export const Portfolios = [
     //     link: "https://dcgradeportal.onrender.com"
     // },
     {
-        id: 5,
+        id: 4,
         body: "Xurepify",
         picture: "https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
         link: "https://shopryte-react.vercel.app/"
